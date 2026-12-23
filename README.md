@@ -1,6 +1,6 @@
 # Curvaceous Clipper
 
-**[Download the current release](https://github.com/CyberspaceVii/curvaceousclipper/releases/latest/download/curvaceousclipper.zip)**
+**[Download ZIP](https://github.com/CyberspaceVii/curvaceousclipper/releases/latest/download/curvaceousclipper.zip) · [Download tar.gz](https://github.com/CyberspaceVii/curvaceousclipper/releases/latest/download/curvaceousclipper.tar.gz) · [All releases](https://github.com/CyberspaceVii/curvaceousclipper/releases)**
 
 Remove the background or subject from a photograph or illustration in GIMP.
 Curvaceous Clipper uses local AI to create an editable layer mask. You can
@@ -20,8 +20,9 @@ sandboxed distributions such as Flatpak and Snap have yet to be validated.
 
 ## Install
 
-1. [Download the ZIP](https://github.com/CyberspaceVii/curvaceousclipper/releases/latest/download/curvaceousclipper.zip)
-   and extract it into a folder.
+1. Download either the [ZIP](https://github.com/CyberspaceVii/curvaceousclipper/releases/latest/download/curvaceousclipper.zip)
+   or [tar.gz](https://github.com/CyberspaceVii/curvaceousclipper/releases/latest/download/curvaceousclipper.tar.gz)
+   archive and extract it into a folder.
 2. Install [Python](https://www.python.org/downloads/) if you need it. On
    Linux, install Python's virtual environment package as well (for example,
    `python3-venv` on Debian and Ubuntu).
